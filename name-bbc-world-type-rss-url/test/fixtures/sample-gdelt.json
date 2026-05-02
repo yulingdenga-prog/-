@@ -1,0 +1,22 @@
+{
+  "articles": [
+    {
+      "url": "https://example.com/conflict-one",
+      "title": "Ceasefire talks continue after border clashes",
+      "seendate": "20260501T091500Z",
+      "socialimage": "https://example.com/image-one.jpg",
+      "domain": "example.com",
+      "language": "English",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://example.cn/conflict-two",
+      "title": "区域安全会议聚焦边境局势",
+      "seendate": "20260501T081000Z",
+      "socialimage": "",
+      "domain": "example.cn",
+      "language": "Chinese",
+      "sourcecountry": "China"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "timezone": "Asia/Shanghai",
+  "defaultSource": "sample-gdelt",
+  "daysBack": 7,
+  "limit": 5,
+  "outputDir": "output-test",
+  "sources": [
+    {
+      "id": "sample-gdelt",
+      "name": "Sample GDELT Fixture",
+      "type": "gdelt-file",
+      "filePath": "test/fixtures/sample-gdelt.json",
+      "languageFilter": [
+        "English",
+        "Chinese"
+      ],
+      "summaryTemplate": "来源域名：{domain}；来源国家：{sourceCountry}；语言：{language}。发布前请打开原文核对。",
+      "enabled": true
+    }
+  ],
+  "wechat": {
+    "titleTemplate": "每日全球动态 {date}",
+    "intro": "本文件用于本地验证。",
+    "includeOriginalLinks": true,
+    "windowTemplate": "最近 {days} 天",
+    "labels": {
+      "generatedAt": "生成时间",
+      "sources": "来源",
+      "window": "范围",
+      "topStories": "今日重点",
+      "summary": "摘要",
+      "time": "时间",
+      "original": "原文",
+      "checklistTitle": "发布前检查",
+      "noItems": "今天没有抓取到符合条件的新闻。"
+    },
+    "checklist": [
+      "核对标题、时间和事实。",
+      "不要直接转载全文，必要时改写为自己的短评或摘要。",
+      "保留原文链接或来源说明。"
+    ]
+  }
+}

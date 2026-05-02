@@ -1,0 +1,66 @@
+﻿{
+    "generatedAt":  "2026-05-01T09:52:08.7643253Z",
+    "timezone":  "Asia/Shanghai",
+    "sources":  [
+                    {
+                        "id":  "world-monitor-gdelt",
+                        "name":  "World Monitor style feed via GDELT",
+                        "url":  "https://api.gdeltproject.org/api/v2/doc/doc"
+                    }
+                ],
+    "count":  4,
+    "items":  [
+                  {
+                      "id":  "https://www.eppingforestguardian.co.uk/news/national/26069387.trump-administration-claims-war-iran-terminated-deadline/",
+                      "title":  "Trump administration claims war in Iran terminated before deadline",
+                      "description":  "来源域名：eppingforestguardian.co.uk；来源国家：United Kingdom；语言：English。发布前请打开原文核对。",
+                      "link":  "https://www.eppingforestguardian.co.uk/news/national/26069387.trump-administration-claims-war-iran-terminated-deadline/",
+                      "pubDate":  "2026-05-01T09:15:00.0000000Z",
+                      "sourceId":  "world-monitor-gdelt",
+                      "sourceName":  "World Monitor style feed via GDELT",
+                      "imageUrl":  "https://www.eppingforestguardian.co.uk/resources/images/20860643.jpg?type=og-image",
+                      "domain":  "eppingforestguardian.co.uk",
+                      "sourceCountry":  "United Kingdom",
+                      "language":  "English"
+                  },
+                  {
+                      "id":  "https://www.yourlocalguardian.co.uk/news/national/26069704.may-day-demonstrations-take-place-amid-rising-energy-costs-due-iran-war/",
+                      "title":  "May Day demonstrations take place amid rising energy costs due to Iran war",
+                      "description":  "来源域名：yourlocalguardian.co.uk；来源国家：United Kingdom；语言：English。发布前请打开原文核对。",
+                      "link":  "https://www.yourlocalguardian.co.uk/news/national/26069704.may-day-demonstrations-take-place-amid-rising-energy-costs-due-iran-war/",
+                      "pubDate":  "2026-05-01T09:15:00.0000000Z",
+                      "sourceId":  "world-monitor-gdelt",
+                      "sourceName":  "World Monitor style feed via GDELT",
+                      "imageUrl":  "https://www.yourlocalguardian.co.uk/resources/images/20860947.jpg?type=og-image",
+                      "domain":  "yourlocalguardian.co.uk",
+                      "sourceCountry":  "United Kingdom",
+                      "language":  "English"
+                  },
+                  {
+                      "id":  "https://baijiahao.baidu.com/s?id=1863966981177932184",
+                      "title":  "黎真主党用 不对称回应 打破以军优势",
+                      "description":  "来源域名：baijiahao.baidu.com；来源国家：China；语言：Chinese。发布前请打开原文核对。",
+                      "link":  "https://baijiahao.baidu.com/s?id=1863966981177932184",
+                      "pubDate":  "2026-05-01T09:15:00.0000000Z",
+                      "sourceId":  "world-monitor-gdelt",
+                      "sourceName":  "World Monitor style feed via GDELT",
+                      "imageUrl":  "",
+                      "domain":  "baijiahao.baidu.com",
+                      "sourceCountry":  "China",
+                      "language":  "Chinese"
+                  },
+                  {
+                      "id":  "https://mb.com.ph/2026/05/01/marcos-vows-disenteng-trabaho-amid-rising-costs-on-labor-day",
+                      "title":  "Manila Bulletin - Marcos vows disenteng trabaho amid rising costs on Labor Day",
+                      "description":  "来源域名：mb.com.ph；来源国家：Philippines；语言：English。发布前请打开原文核对。",
+                      "link":  "https://mb.com.ph/2026/05/01/marcos-vows-disenteng-trabaho-amid-rising-costs-on-labor-day",
+                      "pubDate":  "2026-05-01T09:15:00.0000000Z",
+                      "sourceId":  "world-monitor-gdelt",
+                      "sourceName":  "World Monitor style feed via GDELT",
+                      "imageUrl":  "https://mb.com.ph/manilabulletin/uploads/images/2026/05/01/97918.webp",
+                      "domain":  "mb.com.ph",
+                      "sourceCountry":  "Philippines",
+                      "language":  "English"
+                  }
+              ]
+}

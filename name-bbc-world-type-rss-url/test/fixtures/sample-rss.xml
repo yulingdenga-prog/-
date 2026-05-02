@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Sample News</title>
+    <item>
+      <title><![CDATA[First &amp; Important Story]]></title>
+      <link>https://example.com/first</link>
+      <description><![CDATA[<p>A short summary with <strong>HTML</strong>.</p>]]></description>
+      <pubDate>Fri, 01 May 2026 01:30:00 GMT</pubDate>
+      <guid>first-story</guid>
+      <media:thumbnail url="https://example.com/first.jpg" />
+    </item>
+    <item>
+      <title>Second Story</title>
+      <link>https://example.com/second</link>
+      <description>Another summary.</description>
+      <pubDate>Thu, 30 Apr 2026 13:00:00 GMT</pubDate>
+      <guid>second-story</guid>
+    </item>
+  </channel>
+</rss>

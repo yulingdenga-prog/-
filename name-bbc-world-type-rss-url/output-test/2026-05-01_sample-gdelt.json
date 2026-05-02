@@ -1,0 +1,40 @@
+﻿{
+    "generatedAt":  "2026-05-01T09:51:31.1249364Z",
+    "timezone":  "Asia/Shanghai",
+    "sources":  [
+                    {
+                        "id":  "sample-gdelt",
+                        "name":  "Sample GDELT Fixture",
+                        "url":  null
+                    }
+                ],
+    "count":  2,
+    "items":  [
+                  {
+                      "id":  "https://example.com/conflict-one",
+                      "title":  "Ceasefire talks continue after border clashes",
+                      "description":  "来源域名：example.com；来源国家：United States；语言：English。发布前请打开原文核对。",
+                      "link":  "https://example.com/conflict-one",
+                      "pubDate":  "2026-05-01T09:15:00.0000000Z",
+                      "sourceId":  "sample-gdelt",
+                      "sourceName":  "Sample GDELT Fixture",
+                      "imageUrl":  "https://example.com/image-one.jpg",
+                      "domain":  "example.com",
+                      "sourceCountry":  "United States",
+                      "language":  "English"
+                  },
+                  {
+                      "id":  "https://example.cn/conflict-two",
+                      "title":  "区域安全会议聚焦边境局势",
+                      "description":  "来源域名：example.cn；来源国家：China；语言：Chinese。发布前请打开原文核对。",
+                      "link":  "https://example.cn/conflict-two",
+                      "pubDate":  "2026-05-01T08:10:00.0000000Z",
+                      "sourceId":  "sample-gdelt",
+                      "sourceName":  "Sample GDELT Fixture",
+                      "imageUrl":  "",
+                      "domain":  "example.cn",
+                      "sourceCountry":  "China",
+                      "language":  "Chinese"
+                  }
+              ]
+}
